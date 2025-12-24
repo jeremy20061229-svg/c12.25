@@ -1,0 +1,3 @@
+﻿  Source.cpp
+C:\Users\USER\Desktop\程式12.25\Project4\Project4\Source.cpp(15,22): warning C4267: '=': 將 'size_t' 轉換為 'int'，資料可能遺失
+  Project4.vcxproj -> C:\Users\USER\Desktop\程式12.25\Project4\x64\Debug\Project4.exe
